@@ -16,7 +16,7 @@ LearnJoy is an in-development, Persian-first education management platform for v
 
 ## Current status
 
-The HTML workflow prototype covers enrollment, contract generation and tuition calculations. The private Python/Django foundation now has PostgreSQL-backed CI, with 42 automated tests passing (14 domain tests and 28 Django integration/security tests). Verified capabilities include tenant membership, role-based authorization and branch-scoped access for the existing endpoints. Secure session controls are under development. The production PWA, offline synchronization, payment integrations and messaging remain planned work.
+The private Python/Django beta has integrated enrollment, branch-scoped permissions, tuition receipts and installments, class scheduling with overlap prevention, attendance, learner photographs, private document attachments, and editable contract review drafts. PostgreSQL-backed CI has passed 343 automated tests (63 domain, 270 Django, 10 Chromium browser tests) on the combined reminder-draft branch. Assessment reviews and reminder drafts are intentionally separated from official credential issuance and live SMS delivery. The commercial release, production security, offline sync and deployment remain in development.
 
 ## Planned technology
 
