@@ -16,7 +16,7 @@ LearnJoy is an in-development, Persian-first education management platform for v
 
 ## Current status
 
-The private Python/Django beta has integrated enrollment, branch-scoped permissions, tuition receipts and installments, class scheduling with overlap prevention, attendance, learner photographs, private document attachments, and editable contract review drafts. PostgreSQL-backed CI has passed 343 automated tests (63 domain, 270 Django, 10 Chromium browser tests) on the combined reminder-draft branch. Assessment reviews and reminder drafts are intentionally separated from official credential issuance and live SMS delivery. The commercial release, production security, offline sync and deployment remain in development.
+The private Python/Django beta has integrated enrollment, branch-scoped permissions, tuition receipts and installments, class scheduling with overlap prevention, attendance, learner photographs, private document attachments, and editable contract review drafts. PostgreSQL-backed CI has passed 381 automated tests (63 domain, 307 Django, 11 Chromium browser tests), including an offline attendance browser workflow. Assessment reviews, sample credential registers, consent-scoped synthetic alumni albums, optional authenticator MFA, and a bounded offline attendance pilot are implemented. Official credential issuance and live SMS delivery remain gated. The commercial release, production security, offline sync and deployment remain in development.
 
 ## Planned technology
 
